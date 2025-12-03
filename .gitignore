@@ -1,0 +1,19 @@
+# venv
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Django
+*.sqlite3
+/static/
+/media/
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
